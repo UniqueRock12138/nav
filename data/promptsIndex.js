@@ -171,5 +171,15 @@ window.PROMPT_GROUPS = [
         contentId: "codex-confirm-task-can-execute"  
       }
     ]
+  },
+  {
+    id: "youdao",
+    title: "网页有道翻译",
+    items: [
+      {
+        title: "逐词翻译与语法讲解",
+        contentId: "youdao-translation-and-grammar"
+      }
+    ]
   }
 ];
